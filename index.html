@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Harley Labs Newsletter</title></head>
+<body>
+<h1>Harley Labs</h1>
+<p>Subscribe to our monthly newsletter about email deliverability and automation.</p>
+<form id="signup">
+  <label>First name <input name="firstname"></label>
+  <label>Email <input type="email" name="email" required></label>
+  <label><input type="checkbox" required> I agree to receive the newsletter.</label>
+  <button type="submit">Subscribe</button>
+</form>
+<script>
+document.getElementById('signup').addEventListener('submit', function (e) {
+  e.preventDefault();
+  this.innerHTML = '<p>Thanks! Please confirm the double opt-in email.</p>';
+});
+</script>
+</body>
+</html>
